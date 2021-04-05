@@ -6,6 +6,6 @@ Your unofficial source for all things related to the TradersReality hybrid syste
 
 # Contents
 
-##Terminology
+## Terminology
 
 ## How To Guides
