@@ -7,7 +7,7 @@ Your unofficial source for all things related to the TradersReality hybrid syste
 # Contents
 
 ## Terminology
-A-Z
+[A-Z](https://github.com/traders-reality/Wiki/wiki/Terminology)
 ## How To Guides
 How to sign up for a free IC Markets account
 <br>How to install MT4 and indicators on Windows
