@@ -7,5 +7,8 @@ Your unofficial source for all things related to the TradersReality hybrid syste
 # Contents
 
 ## Terminology
-
+A-Z
 ## How To Guides
+How to sign up for a free IC Markets account
+<br>How to install MT4 and indicators on Windows
+<br>How to install MT4 and indicators on MacOS
